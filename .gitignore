@@ -1,0 +1,10 @@
+.env
+.env.*
+!.env.example
+output/
+data/
+__pycache__/
+*.pyc
+.venv/
+assets300perclient.csv
+*.parquet
